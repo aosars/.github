@@ -18,10 +18,11 @@
 
 ## 反映问题
 
-如果你遇到或目睹不当行为，请私下发邮件至 [conduct@aosar.org](mailto:conduct@aosar.org)，
-说明事情的经过和发生场合。如有相关链接或日期，可一并提供。请仅提供了解事件所必需的个人信息。
+如需向项目反映问题，请发邮件至 [conduct@aosar.org](mailto:conduct@aosar.org)，
+或私下联系未涉事的维护者。请勿公开当事人姓名或事件细节。
+私下说明经过时，请仅提供了解事件所需的信息，如相关链接或日期。
 
-对于发生在 GitHub 上的事件，包括涉及维护者的事件，你也可以[直接向 GitHub 支持团队举报][github-report]。
+对于发生在 GitHub 上的事件，包括涉及维护者的事件，可[直接向 GitHub 支持团队举报][github-report]。
 
 ## 维护者如何处理举报
 

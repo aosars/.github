@@ -23,13 +23,13 @@ or helps with a report is also unacceptable.
 
 ## Reporting a concern
 
-If you experience or witness misconduct, email
-[conduct@aosar.org](mailto:conduct@aosar.org) privately. Describe what
-happened and where. Include links or dates if available. Share only the
-personal information needed to understand the incident.
+To report a concern, email [conduct@aosar.org](mailto:conduct@aosar.org)
+or privately contact a maintainer who is not involved in the incident.
+Keep names and incident details private. Share only the information needed
+to understand what happened, including relevant links or dates.
 
-You can also [report abuse directly to GitHub Support][github-report]
-for incidents on GitHub, including those involving a maintainer.
+For incidents on GitHub, including those involving a maintainer, you can
+[report abuse directly to GitHub Support][github-report].
 
 ## How maintainers respond
 
