@@ -9,23 +9,30 @@
 
 [English](https://github.com/aosars/.github/blob/main/profile/README.md) · [简体中文](https://github.com/aosars/.github/blob/main/profile/README.zh-CN.md)
 
-AOSAR is an independent automotive basic software (BSW) project. We are starting
-with Classic, with a longer-term direction toward Adaptive and service-oriented
-architectures (SOA).
+[AOSAR](https://github.com/aosars/aosar) is an independent automotive basic
+software (BSW) project. Our first implementation is
+[AOSAR Classic](https://github.com/aosars/aosar-classic). Adaptive and
+service-oriented architectures (SOA) are longer-term goals.
 
-Classic uses AUTOSAR CP R26-11 as its reference. Its C11 modules expose
-C99-compatible interfaces. The planned Rust configuration tool will share a
-model, validation and code generation across its command-line and graphical
-interfaces.
+[Documentation portal](https://docs.aosar.org/)
+· [Classic documentation](https://docs.aosar.org/aosar-classic/)
+· [Architecture](https://github.com/aosars/aosar-classic/blob/main/docs/architecture.md)
+· [Project roadmap](https://github.com/aosars/aosar/blob/main/ROADMAP.md)
 
-Classic passes RX-01 through RX-08 on Windows and Linux with a simulated CAN
-driver and handwritten configuration tables. MCU validation is still pending.
+Classic uses AUTOSAR CP R26-11 as a reference. Its C11 modules expose
+C99-compatible interfaces. The host example sends and receives Classical CAN
+and CAN FD frames through Com, PduR, LSduR and CanIf.
 
-[Project roadmap](https://github.com/aosars/aosar/blob/main/ROADMAP.md)
-· [Classic architecture](https://github.com/aosars/aosar-classic/blob/main/docs/architecture.md)
-· [Configuration tool design](https://github.com/aosars/aosar-classic/blob/main/config/README.md)
+With a simulated CAN driver and handwritten configuration tables, Classic
+passes RX-01 through RX-08 on Windows and Linux. MCU validation is pending.
+The planned [Rust configuration tool](https://github.com/aosars/aosar-classic/blob/main/config/README.md)
+will share a model, validation and code generation between its CLI and GUI.
 
-AOSAR-owned code and documentation are licensed under [Apache-2.0](../LICENSE).
-Third-party components retain their own licenses.
+[Contributing](https://github.com/aosars/aosar/blob/main/CONTRIBUTING.md)
+· [Brand assets](https://github.com/aosars/aosar/blob/main/brand/README.md)
+
+For general inquiries, email [contact@aosar.org](mailto:contact@aosar.org).
+
+See each repository for its license. Third-party materials retain their own terms.
 
 Copyright 2026 AOSAR.
