@@ -1,6 +1,6 @@
 # 报告 AOSAR 安全漏洞
 
-[English](https://github.com/aosars/.github/blob/main/SECURITY.md) · 简体中文
+[English](https://github.com/aosars/.github/blob/main/SECURITY.md) | 简体中文
 
 受影响的仓库如有自己的安全策略，请优先遵循。否则，请按以下步骤报告。
 

@@ -1,6 +1,6 @@
 # AOSAR 社区行为准则
 
-[English](https://github.com/aosars/.github/blob/main/CODE_OF_CONDUCT.md) · 简体中文
+[English](https://github.com/aosars/.github/blob/main/CODE_OF_CONDUCT.md) | 简体中文
 
 所有参与 AOSAR 项目的人，包括维护者，都应遵守本准则。适用范围包括 Issue、PR、代码评审、
 社区讨论、项目会议以及与项目工作有关的私信。

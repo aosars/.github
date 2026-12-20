@@ -7,7 +7,7 @@
 
 <p align="center">Automotive Open Software Architecture（汽车开放软件架构）</p>
 
-[English](https://github.com/aosars/.github/blob/main/profile/README.md) · [简体中文](https://github.com/aosars/.github/blob/main/profile/README.zh-CN.md)
+[English](https://github.com/aosars/.github/blob/main/profile/README.md) | 简体中文
 
 [AOSAR](https://github.com/aosars/aosar/blob/main/README.zh-CN.md) 是一个独立的汽车基础软件（BSW）项目。
 我们从 [AOSAR Classic][classic] 起步，

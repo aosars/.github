@@ -1,6 +1,6 @@
 # AOSAR Code of Conduct
 
-English · [简体中文](https://github.com/aosars/.github/blob/main/CODE_OF_CONDUCT.zh-CN.md)
+English | [简体中文](https://github.com/aosars/.github/blob/main/CODE_OF_CONDUCT.zh-CN.md)
 
 Everyone who participates in AOSAR, including maintainers, is expected to
 follow this code. It applies to issues, pull requests, reviews, discussions,

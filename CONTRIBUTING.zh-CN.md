@@ -1,6 +1,6 @@
 # 参与 AOSAR
 
-[English](https://github.com/aosars/.github/blob/main/CONTRIBUTING.md) · 简体中文
+[English](https://github.com/aosars/.github/blob/main/CONTRIBUTING.md) | 简体中文
 
 请先查阅目标仓库的贡献指南、许可证和测试说明。提交信息与评审约定见[共享贡献指南][guide]。
 

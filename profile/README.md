@@ -7,7 +7,7 @@
 
 <p align="center">Automotive Open Software Architecture</p>
 
-[English](https://github.com/aosars/.github/blob/main/profile/README.md) · [简体中文](https://github.com/aosars/.github/blob/main/profile/README.zh-CN.md)
+English | [简体中文](https://github.com/aosars/.github/blob/main/profile/README.zh-CN.md)
 
 [AOSAR](https://github.com/aosars/aosar) is an independent automotive basic
 software (BSW) project. Our first implementation is

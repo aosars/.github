@@ -1,6 +1,6 @@
 # Contributing to AOSAR
 
-English · [简体中文](https://github.com/aosars/.github/blob/main/CONTRIBUTING.zh-CN.md)
+English | [简体中文](https://github.com/aosars/.github/blob/main/CONTRIBUTING.zh-CN.md)
 
 Start with the target repository's contribution guide, license and test
 instructions. The [shared guide][guide] covers commit messages and reviews.

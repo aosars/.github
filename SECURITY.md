@@ -1,6 +1,6 @@
 # Reporting a vulnerability in AOSAR
 
-English · [简体中文](https://github.com/aosars/.github/blob/main/SECURITY.zh-CN.md)
+English | [简体中文](https://github.com/aosars/.github/blob/main/SECURITY.zh-CN.md)
 
 Follow the affected repository's own security policy if it has one.
 Otherwise, use the steps below.
