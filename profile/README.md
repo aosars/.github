@@ -25,8 +25,10 @@ and CAN FD frames through Com, PduR, LSduR and CanIf.
 
 With a simulated CAN driver and handwritten configuration tables, Classic
 passes RX-01 through RX-08 on Windows and Linux. MCU validation is pending.
-The planned [Rust configuration tool](https://github.com/aosars/aosar-classic/blob/main/config/README.md)
-will share a model, validation and code generation between its CLI and GUI.
+
+[AOSAR Configurator](https://github.com/aosars/aosar-configurator) is a Rust
+tool in development for Classic. It is designed to validate ECU configurations
+in ARXML and generate C configuration tables.
 
 [Contributing](https://github.com/aosars/aosar/blob/main/CONTRIBUTING.md)
 · [Brand assets](https://github.com/aosars/aosar/blob/main/brand/README.md)
